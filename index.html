@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>92% Mental Health Control</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #080808;
+        color: #f2f2f2;
+        font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+    }
+
+    .card {
+        width: min(620px, calc(100% - 40px));
+        padding: 42px;
+        border: 1px solid #252525;
+        border-radius: 16px;
+        background: #101010;
+        box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .label {
+        color: #777;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(34px, 7vw, 58px);
+        line-height: .95;
+        letter-spacing: -0.045em;
+    }
+
+    h1 span {
+        color: #ff4d4d;
+    }
+
+    .subtitle {
+        margin: 20px 0 30px;
+        color: #aaa;
+        line-height: 1.6;
+    }
+
+    .steps {
+        display: grid;
+        gap: 10px;
+    }
+
+    .step {
+        padding: 16px 18px;
+        border: 1px solid #222;
+        border-radius: 10px;
+        background: #0c0c0c;
+        transition: .2s ease;
+    }
+
+    .step:hover {
+        transform: translateX(4px);
+        border-color: #383838;
+    }
+
+    .number {
+        color: #666;
+        font-family: monospace;
+        margin-right: 10px;
+    }
+
+    .final {
+        margin-top: 28px;
+        padding-top: 24px;
+        border-top: 1px solid #252525;
+        color: #777;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .final strong {
+        color: #eee;
+    }
+</style>
+</head>
+
+<body>
+
+<main class="card">
+    <div class="label">Geometry Dash Mental Health Guide</div>
+
+    <h1>You died at <span>92%</span>.</h1>
+
+    <p class="subtitle">
+        Before throwing your keyboard into another dimension,
+        follow these scientifically questionable but emotionally
+        reasonable steps.
+    </p>
+
+    <div class="steps">
+        <div class="step">
+            <span class="number">01</span>
+            Accept that 92% is not 100%.
+        </div>
+
+        <div class="step">
+            <span class="number">02</span>
+            Take your hands off the keyboard.
+        </div>
+
+        <div class="step">
+            <span class="number">03</span>
+            Do not immediately start another attempt.
+        </div>
+
+        <div class="step">
+            <span class="number">04</span>
+            Remember: you already proved you can reach 92%.
+        </div>
+
+        <div class="step">
+            <span class="number">05</span>
+            Take a short break. Come back when you're calm.
+        </div>
+
+        <div class="step">
+            <span class="number">06</span>
+            Do not blame the monitor. It did not kill you.
+        </div>
+    </div>
+
+    <div class="final">
+        Current mental stability:
+        <strong id="status">barely operational</strong>
+    </div>
+</main>
+
+<script>
+const statuses = [
+    "barely operational",
+    "recovering",
+    "questionable",
+    "surprisingly stable",
+    "ready for another attempt"
+];
+
+let index = 0;
+
+setInterval(() => {
+    index = (index + 1) % statuses.length;
+    document.getElementById("status").textContent = statuses[index];
+}, 2200);
+</script>
+
+</body>
+</html>
